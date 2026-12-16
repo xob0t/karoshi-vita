@@ -1,0 +1,14 @@
+# Python environment for the Karoshi PS Vita build pipeline and scripts:
+#   uv run build.py Karoshi+v1.2.9.apk --no-deps
+[project]
+name = "karoshi-vita"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "cmake>=3.28",
+    "pillow",
+    "pyelftools",
+]
+
+[tool.uv]
+package = false
